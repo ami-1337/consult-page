@@ -31,5 +31,5 @@ variable "create_github_oidc_provider" {
 variable "github_repo" {
   description = "GitHub repository allowed to assume the deploy role via OIDC."
   type        = string
-  default     = "xap96/consult-page"
+  default     = "ami-1337/consult-page"
 }
