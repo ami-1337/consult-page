@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Adrian IT &amp; Automation Consulting | Automatisierung, Cloud &amp; Cyber Security</title>
+  <meta
+    name="description"
+    content="B2B-IT-Beratung und technische Umsetzung für den Mittelstand: KI-Prozessautomatisierung, AWS/Cloud-FinOps, Cyber Security, AI-Guardrails sowie EU AI Act &amp; NIS2 Technical Readiness."
+  />
+  <link rel="canonical" href="https://consult.by-adrian.de/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="de_DE" />
+  <meta property="og:url" content="https://consult.by-adrian.de/" />
+  <meta
+    property="og:title"
+    content="Adrian IT &amp; Automation Consulting — Automatisierung, Cloud &amp; Cyber Security"
+  />
+  <meta
+    property="og:description"
+    content="Festpreis-Audits (ab 249 €) und maßgeschneiderte B2B-Umsetzung für Automatisierung &amp; KI, AWS-Cloud-Architektur und Cyber Security."
+  />
+  <meta name="robots" content="index, follow" />
+  <link rel="icon" type="image/svg+xml" href="./assets/images/favicon.svg" />
+  <link rel="manifest" href="./site.webmanifest" />
+  <link rel="stylesheet" href="./styles/main.css" />
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfessionalService",
+      "name": "Adrian IT & Automation Consulting",
+      "url": "https://consult.by-adrian.de/",
+      "email": "kontakt@by-adrian.de",
+      "areaServed": ["DE", "AT", "CH", "EU"],
+      "priceRange": "249 € - 449 €+",
+      "description": "B2B-Beratung und technische Umsetzung in den Bereichen Prozessautomatisierung & KI, Cloud Engineering & FinOps, Cyber Security, EU AI Act / NIS2 Technical Readiness sowie CI/CD-Modernisierung."
+    }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Direkt zum Inhalt springen</a>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="./index.html" id="brand-home-link">
+        <img
+          src="./assets/images/favicon.svg"
+          alt=""
+          class="brand-mark"
+          width="34"
+          height="34"
+        />
+        <span class="brand-text">
+          <span class="brand-name">Adrian IT &amp; Automation Consulting</span>
+          <span class="brand-sub">consult.by-adrian.de</span>
+        </span>
+      </a>
+
+      <button
+        type="button"
+        id="nav-toggle"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="site-nav"
+        aria-label="Navigation öffnen"
+      >
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+          <path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+        </svg>
+      </button>
+
+      <nav class="site-nav" id="site-nav" aria-label="Hauptnavigation">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#leistungen" id="nav-services">Leistungen</a></li>
+          <li><a class="nav-link" href="#pakete" id="nav-packages">Pakete &amp; Preise</a></li>
+          <li><a class="nav-link" href="#ablauf" id="nav-process">Ablauf</a></li>
+          <li><a class="nav-link" href="#methodik" id="nav-methodology">Methodik</a></li>
+          <li><a class="nav-link" href="./impressum.html" id="nav-imprint">Impressum</a></li>
+        </ul>
+        <a class="btn btn-primary btn-sm" href="#kontakt" id="nav-cta">Projekt anfragen</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">B2B-IT-Beratung &amp; Technische Umsetzung · DACH / EU</span>
+          <h1 id="hero-heading">
+            Sichere KI-Automatisierung, Cloud-Architektur &amp; Cyber Security ohne Vendor-Lock-in.
+          </h1>
+          <p class="hero-lead">
+            Ich unterstütze KMU, Agenturen und Tech-Teams bei belastbaren Automatisierungs-Workflows,
+            kostenoptimierter AWS-/Multi-Cloud-Infrastruktur und der Absicherung produktiver
+            Software- und LLM-Systeme — auf Wunsch als planbares Festpreis-Paket oder direkt in
+            Ihrer eigenen Cloud-Umgebung.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#pakete" id="hero-cta-packages">Festpreis-Pakete ansehen</a>
+            <a class="btn btn-secondary" href="#kontakt" id="hero-cta-contact">Unverbindliches Scoping anfragen</a>
+          </div>
+          <dl class="hero-meta">
+            <div class="hero-meta-item">
+              <dt>Liefermodell</dt>
+              <dd>Customer-Owned Cloud &amp; Code</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Einstieg</dt>
+              <dd>Ab 249 € Festpreis (3–7 Werktage)</dd>
+            </div>
+            <div class="hero-meta-item">
+              <dt>Rechnungsstellung</dt>
+              <dd>B2B · Kleinunternehmer (§ 19 UStG)</dd>
+            </div>
+          </dl>
+        </div>
+
+        <figure class="hero-visual">
+          <img
+            src="./assets/images/hero-architecture.jpg"
+            alt="Abstrakte Darstellung modularer Cloud-, Automatisierungs- und Sicherheitskomponenten"
+            width="1200"
+            height="900"
+          />
+          <figcaption class="hero-visual-caption">
+            <span>Architekturprinzip: Zero-Trust &amp; Human-in-the-Loop</span>
+            <span>AWS eu-central-1 / EU-konform</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Principles -->
+    <section class="section" aria-labelledby="principles-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Arbeitsweise</span>
+          <h2 id="principles-heading">Klare Ergebnisse statt unverbindlicher Folienschlachten</h2>
+          <p>
+            Jedes Mandat liefert prüfbare Artefakte: funktionierenden Code, gehärtete Terraform-Module,
+            reproduzierbare Test-Suites und eine Dokumentation, die Ihr Team selbst betreiben kann.
+          </p>
+        </div>
+
+        <div class="principles-grid">
+          <article class="principle-card">
+            <div class="principle-num">01 / EIGENTUM</div>
+            <h3>Daten &amp; Infrastruktur bleiben bei Ihnen</h3>
+            <p>
+              Keine proprietäre Blackbox-SaaS: Implementierungen laufen in Ihrem eigenen AWS-,
+              GCP- oder GitHub-Account mit nachvollziehbaren IAM-Rollen und Open-Source-Standards.
+            </p>
+          </article>
+          <article class="principle-card">
+            <div class="principle-num">02 / KONTROLLE</div>
+            <h3>Deterministik vor reiner KI-Heuristik</h3>
+            <p>
+              Kritische Berechnungen, Belegprüfungen und Freigaben werden durch harte Validierungsregeln
+              und verpflichtende Human-in-the-Loop-Gates abgesichert.
+            </p>
+          </article>
+          <article class="principle-card">
+            <div class="principle-num">03 / FINOPS</div>
+            <h3>Kosten- &amp; Scope-Disziplin ab Tag 1</h3>
+            <p>
+              Serverless, Scale-to-Zero und Free-Tier-Optimierung verhindern stille monatliche
+              Cloud-Rechnungen — ergänzt durch transparente Budget-Alarme.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 Pillars -->
+    <section class="section section-alt" id="leistungen" aria-labelledby="services-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Leistungsspektrum</span>
+          <h2 id="services-heading">Fünf spezialisierte Beratungs- und Umsetzungsfelder</h2>
+          <p>
+            Kombination aus drei technischen Kerndisziplinen (Automatisierung &amp; KI, Cloud,
+            Cyber Security) und zwei praxisnahen Ergänzungen für den regulierten DACH-Mittelstand.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card" id="service-automation">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 6h6v6H4V6Zm10 0h6v6h-6V6ZM4 16h6v4H4v-4Zm10-2h6v6h-6v-6Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="service-tag">Kernbereich 01</span>
+            </div>
+            <h3>Automatisierung &amp; KI-Workflows</h3>
+            <p>
+              Aufbau robuster Backoffice-, Dokumenten- und API-Pipelines mit Python, Go oder
+              Workflow-Engines — inklusive menschlicher Freigabeschritte vor jeder Buchung oder Aktion.
+            </p>
+            <ul class="service-list">
+              <li>Automatisierte Beleg-, PDF- &amp; Rechnungsaufbereitung (CSV, Excel, JSON, ERP-Bridge)</li>
+              <li>Human-in-the-Loop-Freigabeflüsse statt unkontrollierter KI-Vollautomatik</li>
+              <li>DSGVO-orientierte Verarbeitung (EU-Endpoints oder 100 % lokale CLI-Pipelines)</li>
+            </ul>
+            <p class="service-note">Lieferobjekt: Getesteter Workflow/Code + Betriebs-Runbook.</p>
+          </article>
+
+          <article class="service-card" id="service-cloud">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M7 18h10a4 4 0 0 0 .8-7.92A5.5 5.5 0 0 0 7.1 8.5 4 4 0 0 0 7 18Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="service-tag">Kernbereich 02</span>
+            </div>
+            <h3>Cloud-Architektur &amp; FinOps (AWS / Multi-Cloud)</h3>
+            <p>
+              Planung, Härtung und Kostenoptimierung moderner Cloud-Setups — von statischem
+              Edge-Hosting bis hin zu Serverless-Containern und Infrastructure-as-Code.
+            </p>
+            <ul class="service-list">
+              <li>AWS &amp; GCP FinOps-Audit: Aufspüren unnötiger Always-On-Kosten &amp; NAT-/DB-Fallen</li>
+              <li>Reproduzierbare Terraform-Module (S3 + CloudFront OAC, Serverless, Budget-Alarme)</li>
+              <li>Keyless CI/CD-Deployments via GitHub Actions OIDC ohne statische Access-Keys</li>
+            </ul>
+            <p class="service-note">Lieferobjekt: Terraform-IaC / Kosten-Audit mit Einsparpotenzial.</p>
+          </article>
+
+          <article class="service-card" id="service-security">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M12 3l7 3v6c0 4.5-3 7.8-7 9-4-1.2-7-4.5-7-9V6l7-3Z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+                  <path d="M9.5 12.5l1.7 1.7 3.3-3.5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="service-tag">Kernbereich 03</span>
+            </div>
+            <h3>Cyber Security &amp; AI-/LLM-Guardrails</h3>
+            <p>
+              Praxisnahe Sicherheitsprüfung Ihrer Repositories, APIs und KI-Agenten — mit Fokus auf
+              reale Angriffsflächen wie Secret-Leaks, CORS-/Auth-Fehler und Indirect Prompt Injection.
+            </p>
+            <ul class="service-list">
+              <li>Repo- &amp; Secret-Hygiene-Audit inkl. CI-Gitleaks-Integration &amp; Dependency-Checks</li>
+              <li>OWASP-API-Review (Auth-Grenzen, CORS, Security-Headers, Least-Privilege IAM)</li>
+              <li>Mehrstufige LLM-Absicherung (Input-Isolation, Control-Protocols, Tool-Scope-Limits)</li>
+            </ul>
+            <p class="service-note">Lieferobjekt: Priorisierter Audit-Report + konkrete Fix-Patches.</p>
+          </article>
+
+          <article class="service-card" id="service-compliance">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2M9 5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2M9 5h6M9 12h6M9 16h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="service-tag">Ergänzung 04</span>
+            </div>
+            <h3>EU AI Act &amp; NIS2 Technical Readiness</h3>
+            <p>
+              Übersetzung regulatorischer Anforderungen in überprüfbare technische Maßnahmen für KMU
+              und Software-Teams — strukturiert, dokumentiert und auditfähig.
+            </p>
+            <ul class="service-list">
+              <li>Technische Bestandsaufnahme für KI-Systeme (Logging, Human-Oversight, Art.-50-Transparenz)</li>
+              <li>NIS2-Basismaßnahmen (Backup-Strategie, Zugriffs-Härtung, Vorfall-Protokollierung)</li>
+              <li>Erstellung technischer System- und Risiko-Dokumentation für interne Reviews</li>
+            </ul>
+            <p class="service-note">Hinweis: Rein technische Umsetzungsberatung (keine Rechtsberatung i. S. d. RDG).</p>
+          </article>
+
+          <article class="service-card service-card--wide" id="service-cicd">
+            <div class="service-head">
+              <span class="service-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+                  <path d="M8 8l-4 4 4 4M16 8l4 4-4 4M13.5 5l-3 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <span class="service-tag">Ergänzung 05</span>
+            </div>
+            <h3>CI/CD-Modernisierung, Architektur-Review &amp; Technisches Projektmanagement</h3>
+            <p>
+              Beschleunigung träger Build-Pipelines, Bereinigung historisch gewachsener Codebases (Go,
+              Python, TypeScript) und Aufbau belastbarer Liefer- und Meilenstein-Strukturen.
+            </p>
+            <ul class="service-list">
+              <li>GitHub-Actions-Optimierung (Caching, Concurrency-Gates, OOM-Prävention auf schlanken Runnern)</li>
+              <li>Unabhängiges Architektur- &amp; Schnittstellen-Review (API-Verträge, Test-Abdeckung, Lizenz-Hygiene)</li>
+              <li>Strukturiertes technisches Projektcontrolling (Earned-Value-Metriken, Risiko-Register, klare Abnahmekriterien)</li>
+            </ul>
+            <p class="service-note">Ideal für kleine Engineering-Teams ohne eigene Vollzeit-DevOps-Abteilung.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fixed-Price Packages -->
+    <section class="section" id="pakete" aria-labelledby="packages-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Transparente Einstiegspakete</span>
+          <h2 id="packages-heading">Klar abgegrenzte Festpreise für schnelle Entscheidungen</h2>
+          <p>
+            Starten Sie risikoarm mit einem fest definierten Arbeitspaket inklusive schriftlichem
+            Ergebnisbericht — oder beauftragen Sie individuelle Projektumsetzung nach vorherigem Scoping.
+          </p>
+        </div>
+
+        <div class="packages-grid">
+          <article class="package-card" id="pkg-finops-sec">
+            <span class="package-kicker">Paket 01 · Audit &amp; Quick-Check</span>
+            <h3>Cloud-FinOps &amp; Security-Hygiene</h3>
+            <div class="package-price-row">
+              <span class="package-price">249 €</span>
+              <span class="package-term">Festpreis</span>
+            </div>
+            <div class="package-turnaround">Lieferzeit: 3–5 Werktage · Remote</div>
+            <ul class="package-features">
+              <li>Analyse eines AWS-/GCP-Kontos oder bis zu 2 Git-Repositories</li>
+              <li>Prüfung auf Secret-Leaks, IAM-Überprivilegierung &amp; offene Ports</li>
+              <li>Aufdecken vermeidbarer Cloud-Fixkosten &amp; Budget-Alarm-Setup</li>
+              <li>Priorisierter Maßnahmenbericht (PDF/Markdown) + 30-Min.-Übergabe</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="btn-select-pkg-1"
+              data-select-package="Paket 01: Cloud-FinOps & Security-Hygiene (249 €)"
+              data-select-pillar="Cloud-Architektur & FinOps (AWS / Multi-Cloud)"
+            >
+              Paket 01 anfragen
+            </button>
+          </article>
+
+          <article class="package-card package-card--featured" id="pkg-automation">
+            <span class="package-kicker">Paket 02 · Implementierung</span>
+            <h3>Automatisierungs-Starter Pipeline</h3>
+            <div class="package-price-row">
+              <span class="package-price">399 €</span>
+              <span class="package-term">Festpreis</span>
+            </div>
+            <div class="package-turnaround">Lieferzeit: 5–7 Werktage · Remote</div>
+            <ul class="package-features">
+              <li>Einrichtung eines abgegrenzten B2B-Automatisierungs-Workflows</li>
+              <li>Z. B. PDF-/Beleg-Extraktion, CSV/Excel-Aufbereitung oder API-Sync</li>
+              <li>Deterministische Plausibilitätsprüfung &amp; Human-in-the-Loop-Gate</li>
+              <li>Vollständiger Quellcode, automatisierte Tests &amp; Betriebs-Doku</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-primary"
+              id="btn-select-pkg-2"
+              data-select-package="Paket 02: Automatisierungs-Starter Pipeline (399 €)"
+              data-select-pillar="Automatisierung & KI-Workflows"
+            >
+              Paket 02 anfragen
+            </button>
+          </article>
+
+          <article class="package-card" id="pkg-ai-audit">
+            <span class="package-kicker">Paket 03 · KI &amp; Compliance</span>
+            <h3>AI-Agent &amp; Readiness Audit</h3>
+            <div class="package-price-row">
+              <span class="package-price">449 €</span>
+              <span class="package-term">Festpreis</span>
+            </div>
+            <div class="package-turnaround">Lieferzeit: 5–7 Werktage · Remote</div>
+            <ul class="package-features">
+              <li>Technisches Red-Teaming Ihrer LLM-/Agenten-Integration (Prompt Injection)</li>
+              <li>Prüfung von Tool-Rechten, Input-Kapselung &amp; Output-Validierung</li>
+              <li>Technischer Gap-Check zu EU AI Act (Art. 50) &amp; NIS2-Protokollierung</li>
+              <li>Konkreter Härtungsplan inkl. Guardrail-Code-Empfehlungen</li>
+            </ul>
+            <button
+              type="button"
+              class="btn btn-secondary"
+              id="btn-select-pkg-3"
+              data-select-package="Paket 03: AI-Agent & Readiness Audit (449 €)"
+              data-select-pillar="EU AI Act & NIS2 Technical Readiness"
+            >
+              Paket 03 anfragen
+            </button>
+          </article>
+        </div>
+
+        <div class="custom-scope-banner">
+          <div>
+            <h3>Größeres Architektur-, Migrations- oder Entwicklungsprojekt?</h3>
+            <p>
+              Für mehrwöchige Umsetzungen, laufende technische Begleitung oder komplexe
+              Multi-Repo-Systeme erstellen wir ein verbindliches Angebot nach Tagessatz oder Festpreis-Meilensteinen.
+            </p>
+          </div>
+          <button
+            type="button"
+            class="btn btn-secondary"
+            id="btn-select-custom"
+            data-select-package="Individuelle Projektarbeit / Tagessatz nach Scoping"
+            data-select-pillar="CI/CD, Architektur-Review & Projektmanagement"
+          >
+            Projekt-Scoping anfragen
+          </button>
+        </div>
+
+        <p class="tax-footnote">
+          Alle Preisangaben richten sich ausschließlich an gewerbliche Kunden (B2B). Gemäß § 19 UStG
+          wird keine Umsatzsteuer berechnet (Kleinunternehmerregelung).
+        </p>
+      </div>
+    </section>
+
+    <!-- 4-Step Process -->
+    <section class="section section-alt" id="ablauf" aria-labelledby="process-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Zusammenarbeit</span>
+          <h2 id="process-heading">Vom Erstkontakt bis zur Abnahme in 4 klaren Schritten</h2>
+          <p>
+            Keine unklaren Abo-Fallen und keine automatischen Abbuchungen: Jedes Mandat wird vorab
+            schriftlich im Leistungsumfang fixiert.
+          </p>
+        </div>
+
+        <div class="process-grid">
+          <article class="process-step">
+            <span class="process-step-num">Schritt 01</span>
+            <h3>Strukturierte Anfrage</h3>
+            <p>
+              Sie schildern kurz Zielsysteme und Aufgabenstellung über den Anfrage-Builder oder
+              direkt per E-Mail an <span class="mono">kontakt@by-adrian.de</span>.
+            </p>
+          </article>
+          <article class="process-step">
+            <span class="process-step-num">Schritt 02</span>
+            <h3>Scoping &amp; Angebot</h3>
+            <p>
+              Innerhalb von 24–48 Stunden erhalten Sie ein verbindliches schriftliches Angebot
+              mit klarem Lieferumfang, Zeitplan und Festpreis.
+            </p>
+          </article>
+          <article class="process-step">
+            <span class="process-step-num">Schritt 03</span>
+            <h3>Umsetzung &amp; Review</h3>
+            <p>
+              Die Arbeit erfolgt über dedizierte Feature-Branches bzw. Least-Privilege-Rollen in
+              Ihrer Infrastruktur — mit laufendem Status-Update.
+            </p>
+          </article>
+          <article class="process-step">
+            <span class="process-step-num">Schritt 04</span>
+            <h3>Übergabe &amp; Abrechnung</h3>
+            <p>
+              Nach erfolgreicher Abnahme von Code, Bericht und Doku erfolgt die ordentliche
+              Rechnungsstellung per SEPA-Überweisung oder Revolut Pro Zahlungslink.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Engineering & Reference Architecture -->
+    <section class="section" id="methodik" aria-labelledby="method-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Engineering-Standards</span>
+          <h2 id="method-heading">Wissenschaftlich fundiert, produktiv erprobt</h2>
+          <p>
+            Beratungsempfehlungen basieren auf realem Go-/Python-/Terraform-Engineering sowie aktuellen
+            Forschungsstandards zu Zero-Trust-Agent-Harnesses, Prompt-Injection-Kontrollprotokollen
+            und automatisierter Compliance-Ableitung.
+          </p>
+        </div>
+
+        <div class="method-layout">
+          <div class="method-panel">
+            <h3>Qualitäts- &amp; Sicherheitsprinzipien</h3>
+            <p>
+              Bei produktiven KI- und Cloud-Systemen reicht „Prompt-Engineering“ nicht aus. Ich
+              verankere Kontrollen dort, wo sie deterministisch greifen:
+            </p>
+            <ul class="service-list">
+              <li><strong>In-Code Scope Enforcement:</strong> Strikte Trennung von untrusted Daten und privilegierten Tool-Aufrufen.</li>
+              <li><strong>Fail-Closed CI/CD-Gates:</strong> Automatisierte Secret-Scans, Link-/Schema-Prüfung und reproduzierbare Tests vor jedem Merge.</li>
+              <li><strong>Zero-Ingress &amp; Least Privilege:</strong> Private Buckets, kurzlebige OIDC-Tokens statt statischer Credentials.</li>
+            </ul>
+          </div>
+
+          <div class="method-panel">
+            <h3>Live-Referenz: Architektur dieser Website</h3>
+            <table class="spec-table">
+              <tbody>
+                <tr>
+                  <th scope="row">Storage &amp; Origin</th>
+                  <td>Privater Amazon S3 Bucket (<span class="mono">eu-central-1</span>, Public Access komplett gesperrt)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Edge &amp; TLS</th>
+                  <td>Amazon CloudFront via Origin Access Control (OAC) + ACM TLS-Zertifikat</td>
+                </tr>
+                <tr>
+                  <th scope="row">Security Headers</th>
+                  <td>CloudFront Function (<span class="mono">HSTS</span>, <span class="mono">CSP</span>, <span class="mono">X-Content-Type-Options</span>)</td>
+                </tr>
+                <tr>
+                  <th scope="row">Deployment</th>
+                  <td>Keyless GitHub Actions OIDC ohne statische AWS-Keys</td>
+                </tr>
+                <tr>
+                  <th scope="row">Datenschutz</th>
+                  <td>0 Cookies, 0 externe Tracker, lokal eingebundene Fonts (<span class="mono">.woff2</span>)</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Inquiry Builder -->
+    <section class="section section-alt" id="kontakt" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <span class="eyebrow">Kontakt &amp; Projektanfrage</span>
+          <h2 id="contact-heading">Unverbindliches Erstgespräch oder Paket-Buchung anfragen</h2>
+          <p>
+            Stellen Sie hier Ihr Briefing zusammen. Es werden keine Formulardaten an Drittanbieter
+            gesendet — Sie versenden die Anfrage direkt aus Ihrem eigenen E-Mail-Postfach.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <form class="form-card" id="inquiry-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="input-name">Ihr Name *</label>
+                <input
+                  type="text"
+                  id="input-name"
+                  name="name"
+                  class="form-control"
+                  placeholder="Max Mustermann"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="input-company">Unternehmen / Organisation</label>
+                <input
+                  type="text"
+                  id="input-company"
+                  name="company"
+                  class="form-control"
+                  placeholder="Muster GmbH"
+                />
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="input-email">Geschäftliche E-Mail *</label>
+                <input
+                  type="email"
+                  id="input-email"
+                  name="email"
+                  class="form-control"
+                  placeholder="name@unternehmen.de"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="select-pillar">Themenbereich</label>
+                <select id="select-pillar" name="pillar" class="form-control">
+                  <option value="Automatisierung & KI-Workflows">Automatisierung &amp; KI-Workflows</option>
+                  <option value="Cloud-Architektur & FinOps (AWS / Multi-Cloud)">Cloud-Architektur &amp; FinOps (AWS / Multi-Cloud)</option>
+                  <option value="Cyber Security & AI-/LLM-Guardrails">Cyber Security &amp; AI-/LLM-Guardrails</option>
+                  <option value="EU AI Act & NIS2 Technical Readiness">EU AI Act &amp; NIS2 Technical Readiness</option>
+                  <option value="CI/CD, Architektur-Review & Projektmanagement">CI/CD, Architektur-Review &amp; Projektmanagement</option>
+                </select>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="select-package">Gewünschtes Einstiegspaket / Rahmen</label>
+              <select id="select-package" name="package" class="form-control">
+                <option value="Paket 01: Cloud-FinOps & Security-Hygiene (249 €)">Paket 01: Cloud-FinOps &amp; Security-Hygiene (249 €)</option>
+                <option value="Paket 02: Automatisierungs-Starter Pipeline (399 €)">Paket 02: Automatisierungs-Starter Pipeline (399 €)</option>
+                <option value="Paket 03: AI-Agent & Readiness Audit (449 €)">Paket 03: AI-Agent &amp; Readiness Audit (449 €)</option>
+                <option value="Individuelle Projektarbeit / Tagessatz nach Scoping">Individuelle Projektarbeit / Tagessatz nach Scoping</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="input-message">Kurzbeschreibung Ihres Vorhabens *</label>
+              <textarea
+                id="input-message"
+                name="message"
+                class="form-control"
+                placeholder="Welche Prozesse, Cloud-Konten oder Systeme sollen geprüft bzw. automatisiert werden? Gibt es einen Wunschtermin?"
+                required
+              ></textarea>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary" id="btn-submit-inquiry">
+                Per E-Mail-Programm absenden
+              </button>
+              <button type="button" class="btn btn-secondary" id="btn-copy-briefing">
+                Briefing kopieren
+              </button>
+            </div>
+
+            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside class="briefing-box" aria-label="Live-Vorschau der Anfrage">
+            <h3>Live-Briefing-Vorschau</h3>
+            <p>
+              Diese strukturierte Zusammenfassung wird automatisch für Ihre E-Mail-Anfrage
+              vorbereitet:
+            </p>
+            <pre id="briefing-preview" class="briefing-preview"></pre>
+
+            <h3>Direkter Kontakt</h3>
+            <ul class="direct-contact-list">
+              <li><strong>E-Mail:</strong> <a href="mailto:kontakt@by-adrian.de" id="contact-email-link">kontakt@by-adrian.de</a></li>
+              <li><strong>Zielgruppe:</strong> B2B · Unternehmen, Agenturen &amp; Solo-Selbstständige (DACH / EU)</li>
+              <li><strong>Abrechnung:</strong> Rechnung gem. § 19 UStG (SEPA / Revolut Pro Zahlungslink)</li>
+            </ul>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3>Adrian IT &amp; Automation Consulting</h3>
+          <p>
+            Unabhängige IT-Beratung &amp; technische Umsetzung für KI-Automatisierung, AWS/Cloud-FinOps,
+            Cyber Security und technische Compliance-Vorbereitung.
+          </p>
+          <p>
+            Rechnungsstellung ohne Umsatzsteuerausweis gemäß § 19 UStG (Kleinunternehmerregelung).
+            Leistungen ausschließlich für Unternehmer (B2B).
+          </p>
+        </div>
+
+        <div>
+          <h3>Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="#leistungen" id="footer-link-services">Leistungsspektrum</a></li>
+            <li><a href="#pakete" id="footer-link-packages">Festpreis-Pakete</a></li>
+            <li><a href="#ablauf" id="footer-link-process">Zusammenarbeit</a></li>
+            <li><a href="#kontakt" id="footer-link-contact">Projektanfrage</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Rechtliches &amp; Compliance</h3>
+          <ul class="footer-links">
+            <li><a href="./impressum.html" id="footer-link-impressum">Impressum (§ 5 DDG)</a></li>
+            <li><a href="./datenschutz.html" id="footer-link-datenschutz">Datenschutzerklärung (DSGVO)</a></li>
+            <li><a href="./rechtliches.html" id="footer-link-rechtliches">Leistungsgrundsätze &amp; B2B-Hinweise</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Adrian IT &amp; Automation Consulting · consult.by-adrian.de</span>
+        <span>Cookie-frei &amp; gehostet in AWS (eu-central-1 / CloudFront)</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./scripts/main.js" defer></script>
+</body>
+</html>
